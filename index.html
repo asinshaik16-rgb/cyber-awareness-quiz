@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your digital awareness and cyber security knowledge.">
+  <title>CyberQuest | Cyber Awareness Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CyberQuest home"><span class="brand-mark">C</span> CYBER<span>QUEST</span></a>
+    <span class="top-note"><span class="status-dot"></span> SECURITY AWARENESS TRAINING</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro" id="intro-screen">
+      <div class="eyebrow"><span class="eyebrow-line"></span> THINK BEFORE YOU CLICK</div>
+      <h1>How cyber<br><span>aware</span> are you?</h1>
+      <p class="intro-copy">Sharpen your digital instincts. Navigate three levels of real-world cyber scenarios, from everyday habits to advanced security decisions.</p>
+      <div class="stats-row">
+        <div><strong>03</strong><small>LEVELS</small></div>
+        <div><strong>15</strong><small>QUESTIONS</small></div>
+        <div><strong>30s</strong><small>PER QUESTION</small></div>
+      </div>
+      <button class="primary-btn" id="start-btn">Start the challenge <span>↗</span></button>
+      <p class="micro-copy">No pressure. Just you, the clock, and better security habits.</p>
+    </section>
+
+    <section class="quiz-panel hidden" id="quiz-screen" aria-live="polite">
+      <div class="quiz-topline">
+        <div><span class="eyebrow">YOUR MISSION</span><h2 id="level-title">Level 01</h2></div>
+        <div class="timer-wrap"><span class="timer-label">TIME LEFT</span><div class="timer" id="timer">30</div></div>
+      </div>
+      <div class="progress-meta"><span id="question-count">QUESTION 01 / 15</span><span id="level-label">FOUNDATIONS</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="question-card">
+        <div class="question-number" id="question-number">01</div>
+        <h3 id="question-text">Question goes here</h3>
+        <div class="answers" id="answers"></div>
+      </div>
+      <div class="quiz-footer"><span id="feedback" role="status">Choose the best answer to continue.</span><button class="next-btn" id="next-btn" disabled>Next question <span>→</span></button></div>
+    </section>
+
+    <section class="result-panel hidden" id="result-screen">
+      <div class="eyebrow"><span class="eyebrow-line"></span> MISSION COMPLETE</div>
+      <div class="result-orb">✓</div>
+      <h2 id="result-heading">Well played.</h2>
+      <p class="result-copy" id="result-copy"></p>
+      <div class="score-card">
+        <div><strong id="final-score">0/15</strong><small>YOUR SCORE</small></div>
+        <div><strong id="final-percent">0%</strong><small>ACCURACY</small></div>
+      </div>
+      <div class="level-breakdown" id="level-breakdown"></div>
+      <button class="primary-btn" id="restart-btn">Try again <span>↻</span></button>
+    </section>
+  </main>
+  <footer><span>CYBERQUEST © 2026</span><span>STAY ALERT. STAY SECURE.</span></footer>
+</body>
+</html>
